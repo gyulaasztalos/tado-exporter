@@ -39,5 +39,6 @@
     }
   ],
   "platformAutomerge": false,
+  "rebaseWhen": "conflicted",
   "ignoreTests": true
 }
